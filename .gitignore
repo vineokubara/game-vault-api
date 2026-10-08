@@ -1,0 +1,13 @@
+# Binary outputs
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / Coverage
+*.out
+
+# Environment variables
+.env

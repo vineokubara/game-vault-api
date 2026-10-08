@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: game-vault-api
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    volumes:
+      - .:/app
